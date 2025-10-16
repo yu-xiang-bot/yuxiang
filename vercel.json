@@ -9,7 +9,7 @@
       "src": "start/package.json",
       "use": "@vercel/static-build",
       "config": {
-        "distDir": "start/dist"
+        "distDir": "dist"
       }
     }
   ],
@@ -23,7 +23,7 @@
     },
     {
       "src": "/(.*)",
-      "dest": "start/dist/index.html"
+      "dest": "index.html"
     }
   ],
   "env": {
