@@ -1,0 +1,15 @@
+{
+  "mcpservers": [
+    {
+      "name": "Supabase",
+      "url": "https://api.supabase.io",
+      "token": "your_supabase_token_here",
+      "type": "supabase",
+      "settings": {
+        "apiKey": "your_supabase_api_key",
+        "projectUrl": "https://your-project-ref.supabase.co"
+      }
+    }
+  ],
+  "defaultServer": "Supabase"
+}
