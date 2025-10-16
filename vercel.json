@@ -2,11 +2,7 @@
   "version": 2,
   "builds": [
     {
-      "src": "backend/app.js",
-      "use": "@vercel/node"
-    },
-    {
-      "src": "start/package.json",
+      "src": "package.json",
       "use": "@vercel/static-build",
       "config": {
         "distDir": "dist"
@@ -15,17 +11,11 @@
   ],
   "routes": [
     {
-      "src": "/api/(.*)",
-      "dest": "backend/app.js"
-    },
-    {
-      "handle": "filesystem"
-    },
-    {
       "src": "/(.*)",
-      "dest": "index.html"
+      "dest": "/index.html"
     }
   ],
+  "cleanUrls": true,
   "env": {
     "NODE_ENV": "production"
   }

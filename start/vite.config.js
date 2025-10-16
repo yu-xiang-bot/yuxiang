@@ -27,6 +27,10 @@ export default defineConfig({
     // 静态资源目录，图片、CSS等文件会放在这个文件夹里
     assetsDir: 'assets',
     // 是否生成 source map 文件（帮助调试，但会增加文件大小）
-    sourcemap: false
+    sourcemap: false,
+    // Rollup 配置，确保入口文件正确
+    rollupOptions: {
+      input: '/index.html'
+    }
   }
 })
